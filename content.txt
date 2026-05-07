@@ -1,0 +1,35 @@
+GiftCopilot.com - The Smarter Way to Find the Perfect Gift
+===========================================================
+
+About GiftCopilot
+-----------------
+GiftCopilot.com is an AI-powered gift finder tool designed to take the stress out of gift shopping.
+Instead of spending hours browsing endless product listings, GiftCopilot guides you through a short,
+personalized quiz and uses your answers to recommend the most thoughtful, relevant gifts for any
+occasion and any person.
+
+How It Works
+------------
+1. Take the Quiz  - Answer a few simple questions about the recipient: their age, interests,
+   personality, and the occasion (birthday, anniversary, holiday, etc.).
+2. Get Personalized Recommendations - Based on your answers, GiftCopilot generates a curated list
+   of gift ideas tailored specifically to that person.
+3. Shop with Confidence - Each recommendation includes context on why it suits the recipient,
+   making it easy to pick the one that will mean the most.
+
+Who Is It For?
+--------------
+- People who find gift shopping overwhelming or time-consuming
+- Last-minute shoppers who need quick, reliable ideas
+- Anyone who wants to give something genuinely thoughtful rather than a generic present
+- Corporate gifting teams looking to personalize employee or client gifts at scale
+
+Key Features
+------------
+- Quiz-based personalization engine
+- Wide range of gift categories (tech, experience, wellness, fashion, hobby, and more)
+- Suitable for all budgets
+- Works for any occasion and relationship type
+- Fast and free to use at GiftCopilot.com
+
+Website: https://giftcopilot.com
